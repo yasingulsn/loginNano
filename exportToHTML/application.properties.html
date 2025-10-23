@@ -1,0 +1,53 @@
+<html>
+<head>
+<title>application.properties</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #699856;}
+.s1 { color: #d4d4d4;}
+.s2 { color: #499cd5;}
+.s3 { color: #cd9069;}
+</style>
+</head>
+<body bgcolor="#1e1e1e">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+application.properties</font>
+</center></td></tr></table>
+<pre><span class="s0"># --- Database ayarlari ---</span>
+<span class="s2">quarkus.datasource.db-kind</span><span class="s1">=</span><span class="s3">postgresql</span>
+<span class="s2">quarkus.datasource.username</span><span class="s1">=</span><span class="s3">postgres</span>
+<span class="s2">quarkus.datasource.password</span><span class="s1">=</span><span class="s3">1234</span>
+<span class="s2">quarkus.datasource.jdbc.url</span><span class="s1">=</span><span class="s3">jdbc:postgresql://localhost:5432/autolab</span>
+<span class="s2">quarkus.hibernate-orm.database.generation</span><span class="s1">=</span><span class="s3">validate</span>
+<span class="s2">quarkus.hibernate-orm.log.sql</span><span class="s1">=</span><span class="s3">true</span>
+
+<span class="s0"># --- JWT Config ---</span>
+<span class="s2">jwt.secret</span><span class="s1">=</span><span class="s3">very-strong-secret-change-me-in-production-use-256-bit-key</span>
+<span class="s2">jwt.expiration.seconds</span><span class="s1">=</span><span class="s3">3600</span>
+
+<span class="s0"># --- HTTPS ve GÃ¼venlik Ayarlari ---</span>
+<span class="s0"># HTTPS iÃ§in SSL sertifikasÄ± gerekli (development iÃ§in false)</span>
+<span class="s2">quarkus.http.ssl-port</span><span class="s1">=</span><span class="s3">8443</span>
+<span class="s2">quarkus.http.insecure-requests</span><span class="s1">=</span><span class="s3">enabled</span>
+
+<span class="s0"># CORS ayarlari</span>
+<span class="s2">quarkus.http.cors</span><span class="s1">=</span><span class="s3">true</span>
+<span class="s2">quarkus.http.cors.origins</span><span class="s1">=</span><span class="s3">http://localhost:3000,https://localhost:3000,http://localhost:5173,http://localhost:5174</span>
+<span class="s2">quarkus.http.cors.headers</span><span class="s1">=</span><span class="s3">accept,authorization,content-type,x-requested-with</span>
+<span class="s2">quarkus.http.cors.methods</span><span class="s1">=</span><span class="s3">GET,POST,PUT,DELETE,OPTIONS</span>
+
+<span class="s0"># HTTP ayarlari</span>
+<span class="s2">quarkus.http.port</span><span class="s1">=</span><span class="s3">8080</span>
+
+<span class="s0"># GÃ¼venlik ayarlari</span>
+<span class="s2">quarkus.http.body-handler.uploads-directory</span><span class="s1">=</span><span class="s3">uploads</span>
+<span class="s2">quarkus.http.body-handler.delete-uploaded-files-on-end</span><span class="s1">=</span><span class="s3">true</span>
+
+<span class="s0"># JWT ayarlari</span>
+<span class="s2">mp.jwt.verify.publickey.location</span><span class="s1">=</span><span class="s3">NONE</span>
+<span class="s2">mp.jwt.verify.issuer</span><span class="s1">=</span><span class="s3">loginNano</span>
+</pre>
+</body>
+</html>
